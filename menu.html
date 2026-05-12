@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Restoran - Food Website</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600&family=Nunito:wght@600;700;800&family=Pacifico&display=swap" rel="stylesheet">
+
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
+    
+        
+       <style>
+    body {
+        font-family: 'Nunito', sans-serif;
+    }
+    .navbar-brand h1 {
+        font-family: 'Pacifico', cursive;
+        color: #FEA116;
+    } 
+
+    .ff-secondary {
+        font-family: 'Pacifico', cursive;
+    }
+    .section-title {
+        position: relative;
+        display: inline-block;
+    }
+    .section-title::after {
+        position: absolute;
+        content: "";
+        width: 45px;
+        height: 2px;
+        top: 50%;
+        right: -55px;
+        background: #FEA116;
+    }
+    /* Mobile par navbar ke links nazar aane ke liye */
+    .navbar-dark .navbar-nav .nav-link {
+        color: white;
+    }
+</style>
+    
+  </head>
+  <body>
+
+   <nav class="navbar navbar-expand-lg navbar-dark bg-dark px-4 px-lg-5 py-3 py-lg-0">
+    <div class="container" >
+        <a href="" class="navbar-brand p-0">
+            <h1 class="text-primary m-0"><i class="fa fa-utensils me-3"></i>Restoran</h1>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+            <span class="fa fa-bars"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarCollapse">
+            <div class="navbar-nav ms-auto py-0">
+                <a href="index.html" class="nav-item nav-link active">Home</a>
+                <a href="about.html" class="nav-item nav-link">About</a>
+                <a href="services.html" class="nav-item nav-link">Service</a>
+                <a href="menu.html" class="nav-item nav-link">Menu</a>
+                <a href="contact.html" class="nav-item nav-link">Contact</a>
+            </div>
+            <a href="index.html" class="btn btn-warning py-2 px-4 ms-3 d-none d-lg-block" style="background-color: #FEA116; border: none; color: white;">Book A Table</a>
+        </div>
+    </div>
+</nav>
+<!-- food menu  -->
+ <div class="container-xxl py-5"  data-aos="fade-up">
+    <div class="container">
+        <div class="text-center">
+            <h5 class="section-title ff-secondary text-center text-primary fw-normal">Food Menu</h5>
+            <h1 class="mb-5">Most Popular Items</h1>
+        </div>
+        <div class="tab-class text-center">
+            <div class="tab-content">
+                <div id="tab-1" class="tab-pane fade show p-0 active">
+                    <div class="row g-4">
+                        <div class="col-lg-6">
+                            <div class="d-flex align-items-center">
+                                <img class="flex-shrink-0 img-fluid rounded" src= "img/src/image copy 14.png" alt="" style="width: 80px; height: 80px; object-fit: cover;">
+                                <div class="w-100 d-flex flex-column text-start ps-4">
+                                    <h5 class="d-flex justify-content-between border-bottom pb-2">
+                                        <span> large platter</span>
+                                        <span class="text-primary">$15</span>
+                                    </h5>
+                                    <small class="fst-italic"> large platter </small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="d-flex align-items-center">
+                                <img class="flex-shrink-0 img-fluid rounded" src="img/src/image copy 6.png" alt="" style="width: 80px; height: 80px; object-fit: cover;">
+                                <div class="w-100 d-flex flex-column text-start ps-4">
+                                    <h5 class="d-flex justify-content-between border-bottom pb-2">
+                                        <span>cheese pizza</span>
+                                        <span class="text-primary">$10</span>
+                                    </h5>
+                                    <small class="fst-italic">Fresh che with veggies.</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="d-flex align-items-center">
+                                <img class="flex-shrink-0 img-fluid rounded" src="img/src/image copy 7.png" alt="" style="width: 80px; height: 80px; object-fit: cover;">
+                                <div class="w-100 d-flex flex-column text-start ps-4">
+                                    <h5 class="d-flex justify-content-between border-bottom pb-2">
+                                        <span>Club Sandwich</span>
+                                        <span class="text-primary">$12</span>
+                                    </h5>
+                                    <small class="fst-italic">Triple layered toasted bread with chicken.</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="d-flex align-items-center">
+                                <img class="flex-shrink-0 img-fluid rounded" src="img/src/image copy 8.png" alt="" style="width: 80px; height: 80px; object-fit: cover;">
+                                <div class="w-100 d-flex flex-column text-start ps-4">
+                                    <h5 class="d-flex justify-content-between border-bottom pb-2">
+                                        <span>kebab</span>
+                                        <span class="text-primary">$18</span>
+                                    </h5>
+                                    <small class="fst-italic">juicy and spicy taste.</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="d-flex align-items-center">
+                                <img class="flex-shrink-0 img-fluid rounded" src="img/src/image copy 9.png" alt="" style="width: 80px; height: 80px; object-fit: cover;">
+                                <div class="w-100 d-flex flex-column text-start ps-4">
+                                    <h5 class="d-flex justify-content-between border-bottom pb-2">
+                                        <span>Beef Steak</span>
+                                        <span class="text-primary">$25</span>
+                                    </h5>
+                                    <small class="fst-italic">Juicy grilled beef with mashed potatoes.</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="d-flex align-items-center">
+                                <img class="flex-shrink-0 img-fluid rounded" src="img/src/image copy 12.png" alt="" style="width: 80px; height: 80px; object-fit: cover;">
+                                <div class="w-100 d-flex flex-column text-start ps-4">
+                                    <h5 class="d-flex justify-content-between border-bottom pb-2">
+                                        <span>Margherita Pizza</span>
+                                        <span class="text-primary">$20</span>
+                                    </h5>
+                                    <small class="fst-italic">Thin crust pizza with fresh basil.</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="d-flex align-items-center">
+                                <img class="flex-shrink-0 img-fluid rounded" src="img/src/image copy 10.png" alt="" style="width: 80px; height: 80px; object-fit: cover;">
+                                <div class="w-100 d-flex flex-column text-start ps-4">
+                                    <h5 class="d-flex justify-content-between border-bottom pb-2">
+                                        <span>Grilled fish and Fries</span>
+                                        <span class="text-primary">$22</span>
+                                    </h5>
+                                    <small class="fst-italic">Lemon garlic butter fish with rice. and some fries</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="d-flex align-items-center">
+                                <img class="flex-shrink-0 img-fluid rounded" src="img/src/image copy 13.png" alt="" style="width: 80px; height: 80px; object-fit: cover;">
+                                <div class="w-100 d-flex flex-column text-start ps-4">
+                                    <h5 class="d-flex justify-content-between border-bottom pb-2">
+                                        <span>Chocolate Cake</span>
+                                        <span class="text-primary">$08</span>
+                                    </h5>
+                                    <small class="fst-italic">Hot chocolate cake with vanilla ice cream.</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- food menu  end -->
+ <div class="container-fluid bg-dark text-light footer pt-5 mt-5" data-aos="fade-up">
+    <div class="container py-5">
+        <div class="row g-5">
+            <div class="col-lg-3 col-md-6">
+                <h4 class="section-title ff-secondary text-start text-primary fw-normal mb-4">Company</h4>
+                <a class="btn btn-link text-white text-decoration-none d-block mb-2" href="">About Us</a>
+                <a class="btn btn-link text-white text-decoration-none d-block mb-2" href="">Contact Us</a>
+                <a class="btn btn-link text-white text-decoration-none d-block mb-2" href="">Reservation</a>
+                <a class="btn btn-link text-white text-decoration-none d-block mb-2" href="">Privacy Policy</a>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <h4 class="section-title ff-secondary text-start text-primary fw-normal mb-4">Contact</h4>
+                <p class="mb-2"><i class="fa fa-map-marker-alt me-3"></i>123 Street, Karachi, Pakistan</p>
+                <p class="mb-2"><i class="fa fa-phone-alt me-3"></i>+012 345 67890</p>
+                <p class="mb-2"><i class="fa fa-envelope me-3"></i>info@example.com</p>
+                <div class="d-flex pt-2">
+                    <a class="btn btn-outline-light btn-social mx-1" href=""><i class="fab fa-twitter"></i></a>
+                    <a class="btn btn-outline-light btn-social mx-1" href=""><i class="fab fa-facebook-f"></i></a>
+                    <a class="btn btn-outline-light btn-social mx-1" href=""><i class="fab fa-youtube"></i></a>
+                    <a class="btn btn-outline-light btn-social mx-1" href=""><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <h4 class="section-title ff-secondary text-start text-primary fw-normal mb-4">Opening</h4>
+                <h5 class="text-light fw-normal">Monday - Saturday</h5>
+                <p>09AM - 09PM</p>
+                <h5 class="text-light fw-normal">Sunday</h5>
+                <p>10AM - 08PM</p>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <h4 class="section-title ff-secondary text-start text-primary fw-normal mb-4">Newsletter</h4>
+                <p>Subscribe to our newsletter for latest updates.</p>
+                <div class="position-relative mx-auto" style="max-width: 400px;">
+                    <input class="form-control border-primary w-100 py-3 ps-4 pe-5" type="text" placeholder="Your email">
+                    <button type="button" class="btn btn-warning position-absolute top-0 end-0 mt-2 me-2 py-2" style="background-color: #FEA116; border: none;">SignUp</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container">
+        <div class="copyright border-top py-4">
+            <div class="row">
+                <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                    &copy; <a class="border-bottom text-decoration-none text-white" href="#">Restoran</a>, All Right Reserved. 
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <div class="footer-menu">
+                        <a href="" class="text-white text-decoration-none mx-2">Home</a>
+                        <a href="" class="text-white text-decoration-none mx-2">Cookies</a>
+                        <a href="" class="text-white text-decoration-none mx-2">Help</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<style>
+    /* Footer Styling */
+    .footer .btn.btn-link {
+        display: block;
+        margin-bottom: 5px;
+        padding: 0;
+        text-align: left;
+        color: rgba(255, 255, 255, 0.5);
+        font-weight: normal;
+        text-transform: capitalize;
+        transition: .3s;
+    }
+
+    .footer .btn.btn-link::before {
+        position: relative;
+        content: "\f105";
+        font-family: "Font Awesome 5 Free";
+        font-weight: 900;
+        margin-right: 10px;
+    }
+
+    .footer .btn.btn-link:hover {
+        color: #FEA116;
+        letter-spacing: 1px;
+        box-shadow: none;
+    }
+
+    .btn-social {
+        width: 35px;
+        height: 35px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 35px;
+        transition: .3s;
+    }
+
+    .btn-social:hover {
+        color: #FEA116;
+        background: white;
+    }
+
+    .copyright {
+        font-size: 14px;
+        color: rgba(255, 255, 255, 0.5);
+    }
+</style>
+<!-- footer -->
+
+  <!-- Bootstrap Bundle -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- AOS Animation JS -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+<script>
+  // Isse animations active ho jayengi
+  AOS.init({
+    duration: 1000,
+    once: true
+  });
+</script>
